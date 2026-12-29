@@ -1,0 +1,29 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"title": "Generated Schema",
+	"type": "object",
+	"properties": {
+		"id": {
+			"type": "integer"
+		},
+		"title": {
+			"type": "string"
+		},
+		"description": {
+			"type": "string"
+		},
+		"date": {
+			"type": "string",
+			"format": "date-time"
+		},
+		"place": {
+			"type": "string"
+		}
+	},
+	"required": [
+		"id",
+		"title",
+		"date",
+		"place"
+	]
+}

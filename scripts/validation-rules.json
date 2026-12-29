@@ -1,0 +1,5 @@
+{
+	"events": {
+		".json": "./validate-event/validate-event.mjs"
+	}
+}
